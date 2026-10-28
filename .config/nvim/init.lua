@@ -8,7 +8,7 @@ require('mini.pairs').setup()
 vim.o.number = true
 
 -- Disable line wrapping
-vim.o.wrap = false
+vim.o.linebreak = true
 
 -- Adjust the width of the tab character
 vim.o.tabstop = 4
