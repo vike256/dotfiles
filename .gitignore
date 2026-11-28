@@ -17,3 +17,12 @@
 # Repeat above for all relevant folders
 !.config/tmux/
 !.config/tmux/tmux.conf
+
+!.config/foot/
+!.config/foot/foot.ini
+
+!.config/sway/
+!.config/sway/config
+
+!.config/wofi/
+!.config/wofi/style.css
